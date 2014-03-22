@@ -5,7 +5,7 @@ Giki is not designed to be used as a runtime for software but rather as part of 
 
 The name "Giki" is derived from the greek word "Logiki" - which means logic or judiciousness according to [this greek dictionary](http://www.kypros.org/cgi-bin/lexicon).
 
-The project of Giki is open ended. Thus, the nature of Giki is apt for change though its, design-wise, intermediate placement in a software chain is likely stable.
+The project of Giki is open ended. Thus, the nature and representation of Giki is apt for change though its, design-wise, intermediate placement in a software chain is likely stable.
 
 Here are some buzzwords related to Giki which may give you a short impression of its applicability (both [OOP](http://en.wikipedia.org/wiki/Object-oriented_programming) and [FP](http://en.wikipedia.org/wiki/Functional_programming) are missing - ouch):
 * [Collection-oriented](https://github.com/jakobehmsen/giki-lang/wiki/Collection-oriented)

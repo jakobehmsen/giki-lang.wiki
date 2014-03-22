@@ -6,7 +6,7 @@ Giki is not designed to be used as a runtime for software but rather as part of 
 To get a short impression of potential domain usages, here are a few properties of Giki:
 * [Collection-oriented](https://github.com/jakobehmsen/giki-lang/wiki/Collection-oriented)
 * [Goal-directed](https://github.com/jakobehmsen/giki-lang/wiki/Goal-directed)
-* Concatenative
+* [Concatenative](https://github.com/jakobehmsen/giki-lang/wiki/Concatenative)
 
 The project of Giki is open ended. Thus, the nature of Giki is apt for change though its, design-wise, intermediate placement in a software chain is likely stable.
 

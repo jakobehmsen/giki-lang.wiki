@@ -12,4 +12,4 @@ To get a short impression of potential domain usages, here are a few properties 
 * [Goal-directed](https://github.com/jakobehmsen/giki-lang/wiki/Goal-directed)
 * [Concatenative](https://github.com/jakobehmsen/giki-lang/wiki/Concatenative)
 
-If this triggered your curiosity, then check out [how to get started with Giki](https://github.com/jakobehmsen/giki-lang/wiki/Examples) and take a look at [some examples of Giki](https://github.com/jakobehmsen/giki-lang/wiki/Examples).
+If this triggered your curiosity, then check out [how to get started with Giki](https://github.com/jakobehmsen/giki-lang/wiki/Getting Started) and take a look at [some examples of Giki](https://github.com/jakobehmsen/giki-lang/wiki/Examples).

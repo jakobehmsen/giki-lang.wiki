@@ -1,7 +1,7 @@
 **Giki - A programming language for intermediate symbol processing**
 
 Giki is a programming language designed as a mapping foundation between software elements and is more concerned with compile-time aspects of software rather than runtime aspects of software.
-Giki is not designed to be used as a runtime for software but rather as part of a build- and simulation environment for such software. Therefore, [the envisioned potential applications of Giki](https://github.com/jakobehmsen/giki-lang/wiki/Potential Applications) leans towards [meta programming](http://en.wikipedia.org/wiki/Metaprogramming).
+Giki is not designed to be used as a runtime for software but rather as part of a build- and simulation environment for such software[^somesamplefootnote]. Therefore, [the envisioned potential applications of Giki](https://github.com/jakobehmsen/giki-lang/wiki/Potential Applications) leans towards [meta programming](http://en.wikipedia.org/wiki/Metaprogramming).
 
 The name "Giki" is derived from the greek word "Logiki" - which means logic or judiciousness according to [this greek dictionary](http://www.kypros.org/cgi-bin/lexicon).
 
@@ -13,3 +13,5 @@ Here are some buzzwords related to Giki which may give you a short impression of
 * [Concatenative](https://github.com/jakobehmsen/giki-lang/wiki/Concatenative)
 
 If this triggered your curiosity, then please check out [how to get started with Giki](https://github.com/jakobehmsen/giki-lang/wiki/Getting Started) and take a look at [some examples of Giki](https://github.com/jakobehmsen/giki-lang/wiki/Examples).
+
+[^somesamplefootnote]: Here is the text of the footnote itself.

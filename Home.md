@@ -8,3 +8,5 @@ To get a short impression of potential domain usages, here are a few properties 
 * Goal-directed
 * Meta programming
 * Concatenative
+
+The project of Giki is open ended.

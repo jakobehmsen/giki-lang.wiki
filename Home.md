@@ -4,7 +4,7 @@ Giki is a programming language designed as a mapping foundation between software
 Giki is not designed to be used as a runtime for software but rather as part of a build and simulation environment for such software.
 
 To get a short impression of potential domain usages, here are a few properties of Giki:
-* Collection-oriented
+* [Collection-oriented](https://github.com/jakobehmsen/giki-lang/wiki/Collection-oriented)
 * Goal-directed
 * Meta programming
 * Concatenative

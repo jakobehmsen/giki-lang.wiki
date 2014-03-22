@@ -1,1 +1,1 @@
-Welcome to the giki-lang wiki!
+# Giki

@@ -8,6 +8,6 @@ To get a short impression of potential domain usages, here are a few properties 
 * [Goal-directed](https://github.com/jakobehmsen/giki-lang/wiki/Goal-directed)
 * Concatenative
 
-The project of Giki is open ended.
+The project of Giki is open ended. Thus, the nature of Giki is apt for change though its, design-wise, intermediate placement in a software chain is likely stable.
 
 The name "Giki" is derived from the greek word "Logiki" which means logic (or judiciousness) according to [this greek dictionary](http://www.kypros.org/cgi-bin/lexicon).

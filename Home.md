@@ -7,3 +7,4 @@ To get a short impression of potential domain usages, here are a few properties 
 * Collection-oriented
 * Goal-directed
 * Meta programming
+* Concatenative

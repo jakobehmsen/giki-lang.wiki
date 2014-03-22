@@ -1,4 +1,4 @@
 *Examples*
 
 The notorious hello world example:
-(({"Hello World"}))
+`"Hello World"`

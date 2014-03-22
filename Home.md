@@ -3,7 +3,7 @@
 Giki is a programming language designed as a mapping foundation between software elements and is more concerned with compile-time aspects of software rather than runtime aspects of software.
 Giki is not designed to be used as a runtime for software but rather as part of a build- and simulation environment for such software. Therefore, the usability of Giki leans towards [meta programming](http://en.wikipedia.org/wiki/Metaprogramming).
 
-The name "Giki" is derived from the greek word "Logiki" - which means logic (or judiciousness) according to [this greek dictionary](http://www.kypros.org/cgi-bin/lexicon).
+The name "Giki" is derived from the greek word "Logiki" - which means logic or judiciousness according to [this greek dictionary](http://www.kypros.org/cgi-bin/lexicon).
 
 The project of Giki is open ended. Thus, the nature of Giki is apt for change though its, design-wise, intermediate placement in a software chain is likely stable.
 

@@ -9,3 +9,5 @@ To get a short impression of potential domain usages, here are a few properties 
 * Concatenative
 
 The project of Giki is open ended.
+
+The name "Giki" is derived from the greek word "Logiki" which means logic (or judiciousness) according to [this greek dictionary](http://www.kypros.org/cgi-bin/lexicon).

@@ -7,6 +7,8 @@ The name "Giki" is derived from the greek word "Logiki" - which means logic or j
 
 The project of Giki is open ended. Thus, the nature and representation of Giki is apt for change though its, design-wise, intermediate placement in software chains is likely stable.
 
+From the landscape of programming languages, many languages inspire the development of Giki - such as [the source of seemingly infinite stimuli for languages branches](http://en.wikipedia.org/wiki/Lisp_(programming_language)).
+
 Here are some buzzwords related to Giki which may help you putting the language into a landscape (both [OOP](http://en.wikipedia.org/wiki/Object-oriented_programming) and [FP](http://en.wikipedia.org/wiki/Functional_programming) are unlisted - whoa):
 * [Collection-oriented](https://github.com/jakobehmsen/giki-lang/wiki/Collection-oriented)
 * [Goal-directed](https://github.com/jakobehmsen/giki-lang/wiki/Goal-directed)

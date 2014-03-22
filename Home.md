@@ -12,4 +12,4 @@ Here are some buzzwords related to Giki which may give you a short impression of
 * [Goal-directed](https://github.com/jakobehmsen/giki-lang/wiki/Goal-directed)
 * [Concatenative](https://github.com/jakobehmsen/giki-lang/wiki/Concatenative)
 
-If this triggered your curiosity, then check out [how to get started with Giki](https://github.com/jakobehmsen/giki-lang/wiki/Getting Started) and take a look at [some examples of Giki](https://github.com/jakobehmsen/giki-lang/wiki/Examples).
+If this triggered your curiosity, then please check out [how to get started with Giki](https://github.com/jakobehmsen/giki-lang/wiki/Getting Started) and take a look at [some examples of Giki](https://github.com/jakobehmsen/giki-lang/wiki/Examples).

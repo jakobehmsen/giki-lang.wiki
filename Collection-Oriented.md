@@ -9,11 +9,17 @@ A program in Giki is basically an implicit link between an input and output, eac
 * ```1``` outputs the integer "1" to the output.
 
 A potentially peculiar of Giki is that >=0 symbols are produced into an output. Thus, the following snippet output may contradict most common intutions; the three integers "1", "2", and "3" are outputted:
-```1 2 3```
+```
+1 2 3
+```
 
 Having the same input and output during a whole program is probably limiting domain usage potential. 
 Therefore, the input and output may be changed during execution. This can be achieved via pipe lines. Consider for instance the following snippet, where the integer "1" is duplicated to the surrounding output:
-```1 >> @ @```
+```
+1 >> @ @
+```
 
 It is also possible to change input and output using first-class values in Giki; for example, the following snippets duplicates and outputs each character of the file at "sourceFilePath" to the file at "targetFilePath":
-```file "sourceFilePath" :>> (@ @)* >>: file "targetFilePath"```
+```
+file "sourceFilePath" :>> (@ @)* >>: file "targetFilePath"
+```

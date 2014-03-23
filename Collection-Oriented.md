@@ -13,7 +13,7 @@ A potentially peculiar of Giki is that zero or more symbols are produced into an
 1 2 3
 ```
 
-Having the same input and output during a whole program is probably limiting domain usage potential. 
+Having the same input and output during the whole execution of a program is probably limiting domain usage potential. 
 Therefore, the input and output may be changed during execution. This can be achieved via pipe lines. Consider for instance the following snippet, where the integer "1" is duplicated to the surrounding output:
 ```
 1 >> @ @

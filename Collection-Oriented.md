@@ -7,6 +7,7 @@ A program in Giki is basically an implicit link between an input and output, eac
 * ```^``` peeks and consumes the current symbol in the input and outputs this symbol to the output.
 * ```_``` consumes the current symbol in the input.
 * ```1``` outputs the integer "1" to the output.
+
 Having the same input and output during a whole program is probably limiting domain usage potential. 
 Therefore, the input and output may be changed during execution. This can be achieved via pipe lines. Consider for instance the following snippet, where the current symbol is duplicated to the outermost output:
 ```

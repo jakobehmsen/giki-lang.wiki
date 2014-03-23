@@ -1,4 +1,8 @@
 **Collection-oriented**
 
 Though not as pure as [APL](http://en.wikipedia.org/wiki/APL_programming_language), Giki provides simpler measures for collection-oriented programming, than what is arguably typically seen in mainstream programming languages.
-A program in Giki is basically an implicit link between an input and output, each seen as a collection to consume and produce, respectively. Most operations in Giki is actually performing operations on these two collections. E.g. ```@``` is an operation
+A program in Giki is basically an implicit link between an input and output, each seen as a collection to consume and produce, respectively. Most operations in Giki is actually performing operations on these two collections. Here are a couple of examples of operators:
+* ```@``` peeks the current symbol in the input and outputs this symbol to the output.
+* ```^``` peeks and consumes the current symbol in the input and outputs this symbol to the output.
+* ```_``` consumes the current symbol in the input.
+* ```1``` outputs the integer "1" to the output.

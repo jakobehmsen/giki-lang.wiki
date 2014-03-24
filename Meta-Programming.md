@@ -54,9 +54,9 @@ When "amodule"  is used as in the following snippet:
 amodule
 <final code>
 ```
-The compiled version of that snippet now becomes:
+The compiled version of that snippet now becomes something like:
 ```
 <initial code>
-<some code>
+${type: "call" target: {identifier: "amodule"}}
 <final code>
 ```

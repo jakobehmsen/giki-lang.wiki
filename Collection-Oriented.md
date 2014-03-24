@@ -1,5 +1,3 @@
-**Collection-oriented**
-
 Though not as pure as [APL](http://en.wikipedia.org/wiki/APL_programming_language), Giki provides simpler measures for collection-oriented programming, than what is arguably typically seen in mainstream programming languages.
 
 A program in Giki is basically an implicit link between an input and an output, each seen as a collection to consume and produce, respectively. All operations in Giki logically affect either one or both of these collections. Here are a couple of examples of operators:

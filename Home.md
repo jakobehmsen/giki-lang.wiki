@@ -12,6 +12,6 @@ From the landscape of programming languages, many languages inspire the developm
 To help you place Giki into a cognitive landscape, here are some buzzwords related to the language (both [OOP](http://en.wikipedia.org/wiki/Object-oriented_programming) and [FP](http://en.wikipedia.org/wiki/Functional_programming) are unlisted - whoa):
 * [Collection-oriented](https://github.com/jakobehmsen/giki-lang/wiki/Collection-oriented)
 * [Goal-directed](https://github.com/jakobehmsen/giki-lang/wiki/Goal-directed)
-* [Macros](https://github.com/jakobehmsen/giki-lang/wiki/Macros)
+* [Meta programming](https://github.com/jakobehmsen/giki-lang/wiki/Meta%20Programming)
 
 If this triggered your curiosity, then please check out [how to get started with Giki](https://github.com/jakobehmsen/giki-lang/wiki/Getting Started) and take a look at [some examples of Giki](https://github.com/jakobehmsen/giki-lang/wiki/Examples).

@@ -1,1 +1,1 @@
-**Code interpolation**
+Code interpolation is concerned with injecting sub-ASTs into super-ASTs.

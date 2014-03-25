@@ -6,7 +6,7 @@ Now, try to start SSG. You should expect a screen looking like the following:
 
 ![SSG initial startup screen](https://raw.githubusercontent.com/jakobehmsen/giki-lang/master/resources/images/ssg-initial-startup-screen.png)
 
-The screen is requesting the user to select a resource store. A resource store is basically just a directory in which files will be created via SSG. Go ahead and create a directory for your first Giki code. Then, click on "Select resource store..." and a directory chooser dialog pops up. Through this dialog select newly created directory. Now a "New Resource" button emerges as illustrated below:
+The screen is requesting the user to select a resource store. A resource store is basically just a directory in which files will be created via SSG. Go ahead and create a directory for your first Giki code. Then, click on "Select resource store..." and a directory chooser dialog pops up. Through this dialog, select the newly created directory. Now a "New Resource" button emerges as illustrated below:
 
 ![SSG screen after first store selection](https://raw.githubusercontent.com/jakobehmsen/giki-lang/master/resources/images/ssg-screen-after-first-store-selection.png)
 

@@ -6,7 +6,7 @@ A program in Giki is basically an implicit link between an input and an output, 
 * ```_``` consumes the current symbol in the input.
 * ```1``` outputs the integer "1" to the output.
 
-A potentially peculiar of Giki is that zero or more symbols are produced into an output. Thus, the output of the following snippet may contradict most common intuitions; the three integers "1", "2", and "3" are outputted:
+A potentially peculiar trait of Giki is that zero or more symbols are produced into an output. Thus, the output of the following snippet may contradict most common intuitions; the three integers "1", "2", and "3" are outputted:
 ```
 1 2 3
 ```

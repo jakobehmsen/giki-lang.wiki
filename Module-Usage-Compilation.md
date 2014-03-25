@@ -1,3 +1,3 @@
 Module usage compilation is the process of generating usages of modules at certain usage spots. A module definition is, principally, always seen as a somewhat generic case from which somewhat specialized cases can be derived. Each usage of a module is considered such a special case. For each module usage, an open compilation is invoked during the compilation of a Giki application. This module compilation is open at two stages of compilation: first during code interpolation and then during modifier application.
 
-Code interpolation is designed to be useful when there is a need for module-specific compilation - whereas modifier application is designed to be useful when there is need for reuse of module compilation.
+Code interpolation is designed to be useful when there is a need for module-specific compilation - whereas modifier application is designed to be useful when there is need to reuse the same kind of module compilation across multiple module definitions.

@@ -35,7 +35,14 @@ Rejected, []
 
 Provoking failure by trying to consume a specific symbol from input using a pipeline:
 ```
-"A" >> ~"B"
+"A" >> ~"B" "IGotB"
 =>
 Rejected, []
+```
+
+Handling failure of consuming a specific symbol from input using a decision:
+```
+"A" >> ~"B" "IGotB" | "IDidntGetB"
+=>
+Accepted, [IDidntGetB]
 ```

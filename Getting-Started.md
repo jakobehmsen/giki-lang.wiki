@@ -3,4 +3,6 @@ The current implementation of Giki requires [_JRE 1.7_](http://www.oracle.com/te
 The simple Giki GUI (SGG) is designed to quickly get started with Giki. You can get SGG [**here**](https://github.com/jakobehmsen/giki-lang/releases/download/0.0.1/giki-gui.jar) as a jar file. Once you've downloaded SSG, then be aware that a "config.props" file is automatically created during startup of SSG in the directory resolved as the current directory. This implicates the need for a certain authorization level.
 
 Now, try to start SSG. You should expect a screen looking like the following:
+[[/resources/images/ssg-initial-startup-screen.png]]
+
 ![SSG initial startup screen](/resources/images/ssg-initial-startup-screen.png)

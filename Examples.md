@@ -4,7 +4,7 @@ The all notorious hello world example:
 ```
 "Hello World!"
 ```
-`=>`
+_=>_
 ```
 [Hello World!]
 ```

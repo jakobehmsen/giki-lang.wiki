@@ -1,4 +1,4 @@
-Meta programming in Giki in oriented towards module compilation using one or more of the following meta programming features:
+Meta programming in Giki in oriented towards [module compilation](https://github.com/jakobehmsen/giki-lang/wiki/Module%20Compilation) using one or more of the following meta programming features:
 * Code interpolation
 * Modifier indication
 

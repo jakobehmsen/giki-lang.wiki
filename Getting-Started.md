@@ -23,5 +23,5 @@ A row should appear in the bottom table. For this row, the two cells below the c
 
 If you now try to close SSG and restart it, you'll notice that your changes to the resource "workspace1" is kept - only the runs are cleared. SSG tries to make the persistence of resource transparent.
 
-At this point, you could check out [some further examples in Giki](https://github.com/jakobehmsen/giki-lang/wiki/Examples.
+At this point, you could check out [some further examples in Giki](https://github.com/jakobehmsen/giki-lang/wiki/Examples).
 

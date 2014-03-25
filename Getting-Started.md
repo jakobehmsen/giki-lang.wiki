@@ -5,3 +5,5 @@ The simple Giki GUI (SGG) is designed to quickly get started with Giki. You can 
 Now, try to start SSG. You should expect a screen looking like the following:
 
 ![SSG initial startup screen](https://raw.githubusercontent.com/jakobehmsen/giki-lang/master/resources/images/ssg-initial-startup-screen.png)
+
+The screen is requesting the user to select a resource store. A resource store is basically just a directory in which files will be created via SSG. Go ahead and create a directory for your first Giki code. 

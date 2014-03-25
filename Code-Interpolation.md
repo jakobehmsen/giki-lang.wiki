@@ -1,1 +1,1 @@
-Code interpolation is concerned with generating and injecting ASTs into other containing ASTs.
+Code interpolation is concerned with generating and injecting ASTs into their surrounding ASTs.

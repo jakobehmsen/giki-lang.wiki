@@ -33,16 +33,23 @@ Provoking failure by trying to consuming more than included in input using a pip
 Rejected, []
 ```
 
+Consuming a specific symbol from input using a pipeline:
+```
+"A" >> ~"A" "IGotA"
+=>
+Rejected, []
+```
+
 Provoking failure by trying to consume a specific symbol from input using a pipeline:
 ```
-"A" >> ~"B" "IGotB"
+"B" >> ~"A" "IGotA"
 =>
 Rejected, []
 ```
 
 Handling failure of consuming a specific symbol from input using a decision:
 ```
-"A" >> ~"B" "IGotB" | "IDidntGetB"
+"B" >> ~"A" "IGotA" | "IDidntGetA"
 =>
-Accepted, [IDidntGetB]
+Accepted, [IDidntGetA]
 ```

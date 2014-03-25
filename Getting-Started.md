@@ -1,3 +1,3 @@
 The current implementation of Giki requires [_JRE 1.7_](http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html) or [_newer_](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html).
 
-[The simple Giki GUI](https://github.com/jakobehmsen/giki-lang/releases/download/0.0.1/giki-gui.jar) is designed to quickly get started with Giki.
+The simple Giki GUI (SGG) is designed to quickly get started with Giki. You can get SGG [**here**](https://github.com/jakobehmsen/giki-lang/releases/download/0.0.1/giki-gui.jar)

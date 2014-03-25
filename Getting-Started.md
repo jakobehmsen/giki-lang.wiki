@@ -15,5 +15,7 @@ Click on "New Resource" to create a new Giki code resource file - then the scree
 ![SSG screen after first new resource](https://raw.githubusercontent.com/jakobehmsen/giki-lang/master/resources/images/ssg-screen-after-first-new-resource.png)
 
 I.e. a new tab page is added which was given the name "workspace1". In the selected directory, a "workspace1.giki" should now exist.
-Now, enter `"Hello World!"`
+Now, enter `"Hello World!"` and click on "Run" - then you should see something similar to the following:
+
+![SSG screen after first run](https://raw.githubusercontent.com/jakobehmsen/giki-lang/master/resources/images/ssg-screen-after-first-run.png)
 

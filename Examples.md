@@ -32,3 +32,10 @@ Provoking failure by trying to consuming more than included in input using a pip
 =>
 Rejected, []
 ```
+
+Provoking failure by trying to consume a specific symbol from input using a pipeline:
+```
+"A" >> ~"B"
+=>
+Rejected, []
+```

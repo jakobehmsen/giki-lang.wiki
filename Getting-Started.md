@@ -21,7 +21,7 @@ Now, enter `"Hello World!"` and click "Run" - then you should see something simi
 
 A row should appear in the bottom table. For this row, the two cells below the columns "Result" and "Output" are probably most interesting. Because Giki uses [goal-directed evaluation](https://github.com/jakobehmsen/giki-lang/wiki/Goal-directed), a run will either result in success or failure. Success is indicated via "Accepted" - and failure is indicated via "Rejected". In this case, the run was succesful. As to the "Output" cell, this cell consists of the topmost produced output of the run - which in this case is the single symbol "Hello World!".
 
-If you now try to close SSG and restart it, you'll notice that your changes to the resource "workspace1" is kept - only the runs are cleared. SSG tries to make the persistence of resource transparent.
+If you now try to close SSG and restart it, you'll notice that your changes to the resource "workspace1" is kept - only the runs are cleared. SSG tries to make the persistence of resources transparent to the user.
 
 At this point, you could check out [some further examples in Giki](https://github.com/jakobehmsen/giki-lang/wiki/Examples).
 

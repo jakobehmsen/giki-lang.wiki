@@ -1,8 +1,8 @@
-Meta programming in Giki in oriented towards module compilation using one or more of the following approaches:
+Meta programming in Giki in oriented towards module compilation using one or more of the following meta programming features:
 * Code interpolation
 * Modifier indication
 
-If a module has no meta programming applications in its definition, then it is merely inlined as is at all of its usage spots.
+If a module has no usage of meta programming features in its definition, then it is merely inlined as is at all of its usage spots.
 
 For instance, the definition:
 ```

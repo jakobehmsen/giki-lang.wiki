@@ -19,5 +19,5 @@ Therefore, the input and output may be changed during execution. This can be ach
 
 It is also possible to change input and output using first-class values in Giki. For example, the following snippet duplicates and outputs each character of the file at "sourceFilePath" to the file at "targetFilePath":
 ```
-file "sourceFilePath" :>> (@ @)* >>: file "targetFilePath"
+file "sourceFilePath" :>> (@ @ _)* >>: file "targetFilePath"
 ```

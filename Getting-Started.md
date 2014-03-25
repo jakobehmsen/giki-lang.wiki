@@ -10,7 +10,9 @@ The screen is requesting the user to select a resource store. A resource store i
 
 ![SSG screen after first store selection](https://raw.githubusercontent.com/jakobehmsen/giki-lang/master/resources/images/ssg-screen-after-first-store-selection.png)
 
-Click on "New Resource" to create a new Giki code resource file. The screen of SSG should change into something looking like the following:
+Click on "New Resource" to create a new Giki code resource file - then the screen of SSG should change into something looking like the following:
 
 ![SSG screen after first new resource](https://raw.githubusercontent.com/jakobehmsen/giki-lang/master/resources/images/ssg-screen-after-first-new-resource.png)
+
+I.e. a new page is added which was given the name "workspace1". In the selected directory, a "workspace1.giki" should now exist.
 

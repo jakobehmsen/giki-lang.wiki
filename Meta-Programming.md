@@ -25,7 +25,7 @@ In such a situation, most programmers would probably expect a call to "amodule" 
 
 Using code interpolation the usage of "amodule" would look something like the following:
 ```
-${type: "call" target: {identifier: "amodule"}}
+${type: "call" target: {type: "placeholder", identifier: "amodule"}}
 ```
 The above will generate an AST which represents a call to "admodule". Clearly, this is a cumbersome way to express a call and it is apt for code duplication, because calling a module is likely quite frequently required. A, most likely, better solution is illustrated below:
 ```
@@ -48,5 +48,5 @@ amodule
 ```
 The compiled version of that snippet now becomes something like:
 ```
-${type: "call" target: {identifier: "amodule"}}
+${type: "call" target: {type: "placeholder", identifier: "amodule"}}
 ```

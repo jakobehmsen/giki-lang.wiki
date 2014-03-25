@@ -5,7 +5,7 @@ The all notorious hello world example:
 [Hello World!]
 ```
 
-Outputting hello world twice:
+Outputting "Hello World!" twice:
 ```
 "Hello World!" "Hello World!"
 =>

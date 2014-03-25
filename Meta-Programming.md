@@ -27,7 +27,7 @@ Using code interpolation the usage of "amodule" would look something like the fo
 ```
 ${type: "call" target: {type: "placeholder", identifier: "amodule"}}
 ```
-The above will generate an AST which represents a call to "admodule". Clearly, this is a cumbersome way to express a call and it is apt for code duplication, because calling a module is likely quite frequently required. A, most likely, better solution is illustrated below:
+The above will generate an AST which represents a call to "amodule". Clearly, this is a cumbersome way to express a call and it is apt for code duplication, because calling a module is likely quite frequently required. A, most likely, better solution is illustrated below:
 ```
 def callable (
     {

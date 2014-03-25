@@ -14,4 +14,4 @@ To help you place Giki into a cognitive landscape, here are some buzzwords relat
 * [Goal-directed](https://github.com/jakobehmsen/giki-lang/wiki/Goal-directed)
 * [Meta programming](https://github.com/jakobehmsen/giki-lang/wiki/Meta%20Programming)
 
-If this triggered your curiosity, then please check out [how to get started with Giki](https://github.com/jakobehmsen/giki-lang/wiki/Getting Started) and take a look at [some examples of Giki](https://github.com/jakobehmsen/giki-lang/wiki/Examples).
+If this triggered your curiosity, then please check out [how to get started with Giki](https://github.com/jakobehmsen/giki-lang/wiki/Getting Started) - or perhaps jump right ahead and take a look at [some examples of Giki](https://github.com/jakobehmsen/giki-lang/wiki/Examples) to get a more concrete impression of Giki.

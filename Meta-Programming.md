@@ -20,7 +20,7 @@ The compiled version of that snippet becomes:
 <some code>
 ```
 
-In such a situation, most programmers would probably expect a call to "amodule" during runtime instead of inlining. To achieve such a behavior, it is necessary to transform the usage of "amodule" into an AST representing a call to "amodule". Two solutions are available for this: code interpolation or modifier indication.
+In such a situation, most programmers would probably expect a call to "amodule" during runtime instead of inlining. To achieve such a behavior, it is necessary to transform the usage of "amodule" into an AST representing a call to "amodule".
 
 Using code interpolation the usage of "amodule" would look something like the following:
 ```

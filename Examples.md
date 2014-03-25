@@ -2,26 +2,33 @@ The all notorious hello world example:
 ```
 "Hello World!"
 =>
-[Hello World!]
+Accepted, [Hello World!]
 ```
 
 Outputting "Hello World!" twice:
 ```
 "Hello World!" "Hello World!"
 =>
-[Hello World!, Hello World!]
+Accepted, [Hello World!, Hello World!]
 ```
 
 Outputting "Hello World!" twice using a pipeline:
 ```
 "Hello World!" >> @ @
 =>
-[Hello World!, Hello World!]
+Accepted, [Hello World!, Hello World!]
 ```
 
 Outputting the integers "1", "2", and "3":
 ```
 1 2 3
 =>
-[1, 2, 3]
+Accepted, [1, 2, 3]
+```
+
+Provoking failure by trying to consuming more than included in input using a pipeline:
+```
+"Hello World!" >> _ _
+=>
+Rejected, []
 ```

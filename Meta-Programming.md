@@ -38,7 +38,7 @@ def callable (
 ```
 Here, a module is defined, which wraps "@" as a target into a call AST. With this definition, it is possible to add "callable" as a modifier to the definition of "amodule" as follows:
 ```
-def callable amodule (
+def _callable_ amodule (
     <some code>
 )
 ```

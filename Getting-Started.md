@@ -5,4 +5,4 @@ The simple Giki GUI (SGG) is designed to quickly get started with Giki. You can 
 Now, try to start SSG. You should expect a screen looking like the following:
 [[/resources/images/ssg-initial-startup-screen.png]]
 
-![SSG initial startup screen](/resources/images/ssg-initial-startup-screen.png)
+![SSG initial startup screen](https://github.com/jakobehmsen/giki-lang/blob/master/resources/images/ssg-initial-startup-screen.png)

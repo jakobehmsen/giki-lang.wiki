@@ -1,7 +1,6 @@
 Meta programming in Giki in oriented towards module compilation using one or more of the following approaches:
-* Access the implicit meta context
-* Access formal meta arguments
-* Indicate modifiers
+* Code interpolation
+* Modifier indication
 
 If a module has no meta programming applications in its definition, then it is merely inlined as is at all of its usage spots.
 

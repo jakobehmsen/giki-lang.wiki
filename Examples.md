@@ -18,3 +18,10 @@ Outputting "Hello World!" twice using a pipeline:
 =>
 [Hello World!, Hello World!]
 ```
+
+Outputting the integers "1", "2", and "3":
+```
+1 2 3
+=>
+[1, 2, 3]
+```

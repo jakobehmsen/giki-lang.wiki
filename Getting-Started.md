@@ -4,20 +4,20 @@ The simple Giki GUI (SGG) is designed to quickly get started with Giki. You can 
 
 Now, try to start SGG. You should expect a screen looking like the following:
 
-![SSG initial startup screen](https://raw.githubusercontent.com/jakobehmsen/giki-lang/master/resources/images/ssg-initial-startup-screen.png)
+![SSG initial startup screen](https://raw.githubusercontent.com/jakobehmsen/giki-lang/master/resources/images/sgg-initial-startup-screen.png)
 
 The screen is requesting the user to select a resource store. A resource store is basically just a directory in which files will be created via SGG. Go ahead and create a directory for your first Giki code. Then, click on "Select resource store..." and a directory chooser dialog pops up. Through this dialog, select the newly created directory. Now a "New Resource" button should emerge as illustrated below:
 
-![SGG screen after first store selection](https://raw.githubusercontent.com/jakobehmsen/giki-lang/master/resources/images/ssg-screen-after-first-store-selection.png)
+![SGG screen after first store selection](https://raw.githubusercontent.com/jakobehmsen/giki-lang/master/resources/images/sgg-screen-after-first-store-selection.png)
 
 Click on "New Resource" to create a new Giki code resource file - then the screen of SSG should change into something looking like the following:
 
-![SSG screen after first new resource](https://raw.githubusercontent.com/jakobehmsen/giki-lang/master/resources/images/ssg-screen-after-first-new-resource.png)
+![SSG screen after first new resource](https://raw.githubusercontent.com/jakobehmsen/giki-lang/master/resources/images/sgg-screen-after-first-new-resource.png)
 
 I.e. a new tab page is added which was given the name "workspace1". In the selected directory, a "workspace1.giki" should now exist.
 Now, enter `"Hello World!"` and click "Run" - then you should see something similar to the following:
 
-![SGG screen after first run](https://raw.githubusercontent.com/jakobehmsen/giki-lang/master/resources/images/ssg-screen-after-first-resource-run.png)
+![SGG screen after first run](https://raw.githubusercontent.com/jakobehmsen/giki-lang/master/resources/images/sgg-screen-after-first-resource-run.png)
 
 A row should appear in the bottom table. For this row, the two cells below the columns "Result" and "Output" are probably most interesting. Because Giki uses [goal-directed evaluation](https://github.com/jakobehmsen/giki-lang/wiki/Goal-directed), a run will either result in success or failure. Success is indicated via "Accepted" - and failure is indicated via "Rejected". In this case, the run was succesful. As to the "Output" cell, this cell consists of the topmost produced output of the run - which in this case is the single symbol "Hello World!".
 

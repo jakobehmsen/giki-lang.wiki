@@ -26,7 +26,7 @@ Outputting the integers "1", "2", and "3":
 Accepted, [1, 2, 3]
 ```
 
-Provoking failure by trying to consuming more than included in input using a pipeline:
+Provoking failure by trying to consume more than included in input using a pipeline:
 ```
 "Hello World!" >> _ _
 =>

@@ -37,7 +37,7 @@ Consuming a specific symbol from input using a pipeline:
 ```
 "A" >> ~"A" "IGotA"
 =>
-Rejected, []
+Accepted, ["IGotA"]
 ```
 
 Provoking failure by trying to consume a specific symbol from input using a pipeline:
